@@ -1,5 +1,5 @@
 
-# homepage
+# How to use
 
 このWikiでは、みんなに伝えたい備忘録をまとめます。
 
