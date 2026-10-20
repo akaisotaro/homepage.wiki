@@ -18,7 +18,7 @@ MuseScore Studioは、五線譜やTAB譜を作成できる無料の楽譜作成�
 
 ## 導入方法
 
-1. [[MuseScore公式サイト](https://musescore.org/)からインストールする。
+1. [MuseScore公式サイト](https://musescore.org/)からインストールする。
 2. 新しいスコアを作成する。
 3. 楽器を選択して音符を入力する。
 4. 再生して確認する。
