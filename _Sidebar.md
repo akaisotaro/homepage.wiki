@@ -1,5 +1,5 @@
 
-- [Top](Home)
+- [TOP](Home)
 
 ### ジャンル
 
