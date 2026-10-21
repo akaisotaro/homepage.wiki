@@ -21,8 +21,6 @@
 ## 練習
 $\color{green}{\text{緑色の文字}}$ **太字** *斜体* <ins>下線</ins> <mark>マーカー</mark> `code`
 
-<ins> <mark> <strong> *アクセスカウンタ* <strong> </mark> </ins> ![Visitors](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fakaisotaro%2Fhomepage%2Fwiki&label=Visitors&icon=eye&color=%23198754&style=flat&tz=Asia%2FTokyo)
-
 > [!NOTE]
 > NOTEです。
 
