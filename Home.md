@@ -109,3 +109,5 @@
 ---
 
 - [[このWikiについて]]
+- アクセスカウンタ
+    - ![Visitors](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fakaisotaro%2Fhomepage%2Fwiki&label=Visitors&icon=eye&color=%23198754&style=flat&tz=Asia%2FTokyo)
