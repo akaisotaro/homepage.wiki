@@ -8,7 +8,7 @@
 
 - 2026/10/20：[[マルチストンプ小型化]]
 
-## カテゴリ
+## 全記事
 
 <details>
 <summary><strong>音楽</strong></summary>
