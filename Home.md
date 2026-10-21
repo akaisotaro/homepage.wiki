@@ -90,15 +90,13 @@
 <details>
 <summary><strong>その他</strong></summary>
 
-### ゲーム
-- [[Steam]]
-- [[Nintendo Switch 2]]
-- [[スマホゲーム]]
-    - 原神
-    - Sky
-- [[ゲーム制作]]
-
-### その他
+- ゲーム
+    - [[Steam]]
+    - [[Nintendo Switch 2]]
+    - [[スマホゲーム]]
+        - 原神
+        - Sky
+    - [[ゲーム制作]]
 - [[編み物]]
 - [[映画]]
 - [[旅行]]
