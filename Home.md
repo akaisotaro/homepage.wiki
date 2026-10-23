@@ -120,9 +120,7 @@
 - アクセス数（当日/累計）
     - ![Visitors](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fakaisotaro%2Fhomepage%2Fwiki&label=Visitors&icon=eye&color=%23198754&style=flat&tz=Asia%2FTokyo)
 - [👍この記事にいいねする](https://github.com/akaisotaro/homepage/issues/1)
-- 
-[![いいね数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fakaisotaro%2Fhomepage%2Fissues%2F1&query=%24.reactions%5B%27%2B1%27%5D&label=Likes&color=blue)](https://github.com/akaisotaro/homepage/issues/1)
-
+- [![いいね数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fakaisotaro%2Fhomepage%2Fissues%2F1&query=%24.reactions%5B%27%2B1%27%5D&label=Likes&color=blue)](https://github.com/akaisotaro/homepage/issues/1)
 [![コメント数](https://img.shields.io/github/issues/detail/comments/akaisotaro/homepage/1?label=コメント)](https://github.com/akaisotaro/homepage/issues/1) 
 
 
