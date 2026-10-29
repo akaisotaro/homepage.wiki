@@ -39,6 +39,9 @@
     - EasyEDA Pro
     - FreeCAD
     - A1 mini
+- [[目数カウンター]]
+    - UIAPduino
+    - LiPoバッテリー
 - [[扇風琴]]
     - フォトダイオード
 - [[電子工作アイデア集]]
